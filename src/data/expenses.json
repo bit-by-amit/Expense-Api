@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1cb5382e-857d-49e1-809e-2c988ccef3a5",
+    "title": "Lunch",
+    "amount": 250.5,
+    "category": "Food",
+    "date": "2026-08-01"
+  },
+  {
+    "id": "61c6323c-cf03-497f-bee7-45a450d4d017",
+    "title": "Bus Ticket",
+    "amount": 100,
+    "category": "Travel",
+    "date": "2026-08-01"
+  }
+]
