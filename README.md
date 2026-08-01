@@ -69,7 +69,7 @@ date in `YYYY-MM-DD` format.
 | `GET` | `/health` | Check whether the API is running |
 | `POST` | `/api/expenses/addExpense` | Add an expense |
 | `GET` | `/api/expenses/getExpenses` | View all expenses |
-| `GET` | `/api/expenses?category=Food` | Filter expenses by category |
+| `GET` | `/api/expenses/getExpenses?category=Food` | Filter expenses by category |
 | `GET` | `/api/expenses/totals` | Get overall and category totals |
 | `GET` | `/api/expenses/totals?category=Food` | Get a total for one category |
 | `DELETE` | `/api/expenses/:id` | Delete an expense |
@@ -84,7 +84,7 @@ was stored first.
 ### Add an expense
 
 ```bash
-curl -X POST http://localhost:3000/api/expenses \
+curl http://localhost:3000/api/expenses/getExpenses
   -H "Content-Type: application/json" \
   -d '{"title":"Lunch","amount":250.50,"category":"Food","date":"2026-08-01"}'
 ```
